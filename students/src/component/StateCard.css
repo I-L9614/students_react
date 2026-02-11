@@ -1,0 +1,17 @@
+
+.filter-button {
+    background-color: #ffffff;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    border: #ffffff 1px solid;
+    border-radius: 10px;
+}
+
+.card-num{
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #4f46e5;
+}
